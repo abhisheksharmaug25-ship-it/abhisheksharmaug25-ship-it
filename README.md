@@ -1,16 +1,24 @@
-<img src="assets/header.svg" width="960" alt="Abhishek Sharma — NSUT undergraduate building full-stack projects and learning backend engineering">
+## Abhishek Sharma
 
-I'm an undergraduate at **NSUT**. I build full-stack projects and I'm currently learning **FastAPI and system design**, with a focus on how APIs, databases, and application logic fit together.
+Engineering undergraduate at Netaji Subhas University of Technology (NSUT), with experience in full-stack development and AI-driven software engineering.
 
-## Featured projects
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [**RescuePlate**](https://github.com/abhisheksharmaug25-ship-it/DSA-project-RESCUEPLATE) | Coordinates surplus food donations, volunteer pickups, and delivery routes. | Next.js, TypeScript, PostgreSQL, Prisma |
-| [**EcoGenius**](https://github.com/abhisheksharmaug25-ship-it/EcoGenius) · [Live demo](https://ecogenius-eight.vercel.app) | Helps households track electricity, water, and carbon footprint. | Next.js, TypeScript, Tailwind CSS |
 
-## Contribution city
+Focused on designing scalable systems, developing reliable software solutions, and integrating artificial intelligence into real-world applications.
 
-<img src="assets/activity.svg" width="960" alt="GitHub contribution city and animated fish. Taller buildings represent more contributions. The fish eats only hollow markers for days with no contributions.">
+### Areas of Interest
 
-[View my GitHub activity](https://github.com/abhisheksharmaug25-ship-it#contribution-activity)
+- Software Engineering
+- Backend Engineering & System Architecture
+- Full-Stack Development
+- Forward Deployed Engineering
+
+### Currently Exploring
+
+- Agentic AI & Autonomous Systems
+- Multi-Agent Architectures & Orchestration
+- Agentic RAG & Context Engineering
+- LLM Integration & AI Infrastructure
+- Intelligent Workflow Automation
+
+Interested in building production-ready software and contributing to the next generation of intelligent systems.
