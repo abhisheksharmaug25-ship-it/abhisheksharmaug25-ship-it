@@ -1,0 +1,32 @@
+name: Refresh contribution graphics
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/render-activity.mjs
+      - .github/workflows/profile-activity.yml
+  schedule:
+    - cron: '29 2 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Generate contribution artwork
+        run: node scripts/render-activity.mjs
+      - name: Publish updated artwork
+        run: |
+          git add assets/activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh contribution artwork'
+          git push
